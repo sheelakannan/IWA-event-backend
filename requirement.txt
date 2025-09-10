@@ -1,0 +1,22 @@
+# Core
+sentence-transformers
+faiss-cpu
+numpy
+requests
+tqdm
+python-dotenv
+
+# Document reading
+PyPDF2
+python-docx
+
+# Translation
+googletrans==4.0.0rc1
+
+# Text-to-Speech
+gTTS
+
+# API
+fastapi
+uvicorn
+python-multipart
